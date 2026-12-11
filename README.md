@@ -8,7 +8,6 @@ MeetMind is a full-stack conversational AI application that turns meeting transc
 
 - [Overview](#overview)
 - [Key Features](#key-features)
-- [Screenshots](#screenshots)
 - [Architecture](#architecture)
 - [Technology Stack](#technology-stack)
 - [Getting Started](#getting-started)
@@ -45,17 +44,6 @@ This project was built as a practical exploration of retrieval-augmented generat
 - **Transcript Navigation:** Navigate from a citation to the corresponding transcript location.
 - **Meeting Workspace:** Review summaries, discussions, decisions, and action items in one interface.
 
-## Screenshots
-
-Add your application screenshots to the repository under `docs/screenshots/`.
-
-| Dashboard | Meeting Workspace |
-|---|---|
-| ![MeetMind Dashboard](docs/screenshots/dashboard.png) | ![Meeting Workspace](docs/screenshots/meeting-workspace.png) |
-
-| AI Assistant |
-|---|
-| ![MeetMind Assistant](docs/screenshots/assistant.png) |
 
 ## Architecture
 
