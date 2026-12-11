@@ -1,0 +1,24 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+backend/data/
+*.faiss
+
+# Node / Next.js
+node_modules/
+.next/
+*.tsbuildinfo
+out/
+npm-debug.log*
+
+# Editors and OS
+.DS_Store
+.vscode/
+/work/*.log

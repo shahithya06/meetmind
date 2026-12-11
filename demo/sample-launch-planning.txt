@@ -1,0 +1,10 @@
+[00:00:00] Maya Chen: This is our Q4 launch readiness meeting on December 9, 2026. The goal is to agree on the beta audience, finish setup work, and surface anything that could block launch.
+[00:00:18] Oliver Grant: Customer Success has heard that new admins pause at role selection. They are not sure which role to choose before inviting the rest of their team.
+[00:00:41] Priya Nair: I can rewrite the role-selection copy and send the updated version to Customer Success by December 15, 2026.
+[00:01:05] Drew Foster: A guided setup tour could also help. I have not tested that idea yet, so I would treat it as an option rather than part of the current plan.
+[00:01:32] Maya Chen: Agreed. For this release, we will open the beta to five design partners and leave the guided tour out until we have usability results.
+[00:02:02] Oliver Grant: The five partners we discussed are Northstar, Juniper, Coastline, Fieldnote, and Beacon. Customer Success can help us schedule their onboarding sessions.
+[00:02:24] Lena Ortiz: What happens if the privacy-copy review is still open when we are ready to invite the beta partners?
+[00:02:42] Maya Chen: We will not invite customers until Legal signs off. Mia Patel will confirm the privacy-copy review with Legal by December 18, 2026.
+[00:03:06] Priya Nair: I will share the revised role copy with Oliver by December 15. After that, Customer Success can use it in the partner onboarding sessions.
+[00:03:28] Maya Chen: To recap, the beta is limited to five design partners, the guided tour is deferred, and customer invitations wait for Legal approval. We will review the setup results before revisiting the tour.
